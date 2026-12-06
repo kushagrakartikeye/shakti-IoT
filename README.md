@@ -11,6 +11,7 @@ An end-to-end RISC-V hardware–software telemetry pipeline built around the **S
 > 
 > 
 > 
+<img width="1138" height="859" alt="WhatsApp Image 2026-12-06 at 23 45 18" src="https://github.com/user-attachments/assets/4c5b0376-d02f-4ee3-8556-a2d442a40bbf" />
 
 ---
 
@@ -20,28 +21,27 @@ Add your captured bench photos and terminal/browser screenshots under `docs/scre
 
 * **ThingSpeak Channel Telemetry (`Field 1 Chart` & `Field 2 Chart`):**
 
-
+<img width="1600" height="764" alt="WhatsApp Image 2026-03-28 at 20 22 01" src="https://github.com/user-attachments/assets/2ee92674-4561-49d8-a999-524af2080d82" />
 
 * **Arty A7 Hardware Bench Setup:**
 
-
+<img width="1600" height="1013" alt="WhatsApp Image 2026-03-28 at 15 37 14" src="https://github.com/user-attachments/assets/208363d1-57a0-49ab-8621-a595652ab1d6" />
 
 * **Ubuntu Terminal — Live Sensor & AT Command Log (`Minicom` on `/dev/ttyUSB1`):**
 
-
+<img width="1600" height="845" alt="WhatsApp Image 2026-03-28 at 20 20 52" src="https://github.com/user-attachments/assets/49071a1e-cb24-4aad-ae7d-0ce545b2595f" />
 
 * **Ubuntu Terminal — Remote Debugging with `riscv32-unknown-elf-gdb` (`localhost:3333`):**
 
-
+<img width="1138" height="859" alt="WhatsApp Image 2026-12-06 at 23 45 18" src="https://github.com/user-attachments/assets/9f3828cd-2cd1-45ec-938f-e778524849e5" />
 
 * **Ubuntu Terminal — Shakti Pinaka Boot Banner (`RV32IMACNU`):**
 
-
+<img width="499" height="461" alt="Screenshot 2026-01-17 132156" src="https://github.com/user-attachments/assets/4ec052d5-e8b9-4af7-843e-96633267acb5" />
 
 * **Nexys 4 DDR Hardware Bench Setup:**
 
-
-
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-06 at 23 45 16" src="https://github.com/user-attachments/assets/657f629c-6e72-4106-8c7d-d65188c66681" />
 
 ---
 
